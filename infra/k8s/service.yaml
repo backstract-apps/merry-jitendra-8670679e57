@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: merry-jitendra-8670679e57-srv
+spec:
+  selector:
+    app: merry-jitendra-8670679e57
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
